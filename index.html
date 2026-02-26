@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#6750A4" />
+    <title>RedirectPage</title>
+
+    <!-- Typography + Icons -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@400&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- App styles -->
+    <link rel="stylesheet" href="./index.css" />
+  </head>
+
+  <body>
+    <main class="viewport">
+      <section class="card" aria-label="Форма ввода">
+        <h1 class="title"><span class="symbol" aria-hidden="true">link</span>Тест редиректов</h1>
+
+        <form id="form" autocomplete="off" novalidate>
+          <md-filled-text-field
+            id="input"
+            label="Введите текст"
+            placeholder="Например: https://example.com"
+            supporting-text="Нажмите кнопку или Enter"
+            inputmode="url"
+          ></md-filled-text-field>
+
+          <div class="actions">
+            <md-filled-button id="btn" type="submit">
+              Продолжить
+            </md-filled-button>
+          </div>
+        </form>
+
+        <p class="hint" id="hint" aria-live="polite"></p>
+      </section>
+    </main>
+
+    <!-- Material 3 (Material Web) -->
+    <script type="module" src="https://unpkg.com/@material/web/all.js?module"></script>
+
+    <!-- App script -->
+    <script type="module" src="./index.js"></script>
+  </body>
+</html>
+
